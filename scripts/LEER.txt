@@ -1,0 +1,22 @@
+* versiones de Python: py -0
+  (Usar la versión 3.10 )
+
+1) py -3.10 -m venv env
+
+2) env\Scripts\activate
+   
+	(verificar versión python --version)
+
+3) Instalar archivos de requerimientos
+
+	pip install -r requirements.txt
+
+4) Instalar librería FastAPI
+	 pip install fastapi uvicorn 
+
+	fastapi: Para crear Api's consumibles en Python
+	uvicorn: Servidor que usara fastapi
+	
+
+5) LEVANTAR SERVIDOR
+uvicorn app:app --reload
