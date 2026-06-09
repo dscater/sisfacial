@@ -22,7 +22,12 @@
     "/imgs/productos/default.png": "/imgs/productos/default.png",
     "/imgs/users/1666903970_JPERES.jpg": "/imgs/users/1666903970_JPERES.jpg",
     "/imgs/users/1674665167_MGONZALES.jpg": "/imgs/users/1674665167_MGONZALES.jpg",
+    "/imgs/users/1781006176_JPERES.png": "/imgs/users/1781006176_JPERES.png",
     "/imgs/users/default.png": "/imgs/users/default.png",
+    "/imgs/users/facial/jperes.jpg": "/imgs/users/facial/jperes.jpg",
+    "/imgs/users/facial/logs/jperesLOG.jpg": "/imgs/users/facial/logs/jperesLOG.jpg",
+    "/imgs/users/facial/logs/login/jperesLOG.jpg": "/imgs/users/facial/logs/login/jperesLOG.jpg",
+    "/imgs/users/facial/registros/JPERES.jpg": "/imgs/users/facial/registros/JPERES.jpg",
     "/webfonts/fa-brands-400.eot": "/webfonts/fa-brands-400.eot",
     "/webfonts/fa-brands-400.svg": "/webfonts/fa-brands-400.svg",
     "/webfonts/fa-brands-400.ttf": "/webfonts/fa-brands-400.ttf",
@@ -37,10 +42,5 @@
     "/webfonts/fa-solid-900.svg": "/webfonts/fa-solid-900.svg",
     "/webfonts/fa-solid-900.ttf": "/webfonts/fa-solid-900.ttf",
     "/webfonts/fa-solid-900.woff": "/webfonts/fa-solid-900.woff",
-    "/webfonts/fa-solid-900.woff2": "/webfonts/fa-solid-900.woff2",
-    "/imgs/users/facial/jperes.jpg": "/imgs/users/facial/jperes.jpg",
-    "/imgs/users/facial/logs/jperesLOG.jpg": "/imgs/users/facial/logs/jperesLOG.jpg",
-    "/imgs/users/facial/logs/login/jperesLOG.jpg": "/imgs/users/facial/logs/login/jperesLOG.jpg",
-    "/imgs/users/1781006176_JPERES.png": "/imgs/users/1781006176_JPERES.png",
-    "/imgs/users/facial/registros/JPERES.jpg": "/imgs/users/facial/registros/JPERES.jpg"
+    "/webfonts/fa-solid-900.woff2": "/webfonts/fa-solid-900.woff2"
 }
