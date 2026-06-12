@@ -18,7 +18,12 @@
                         ><b v-text="empresa"></b
                     ></router-link>
                 </div>
-                <div class="card-body">
+                <div class="card-body pt-1">
+                    <div class="row">
+                        <div class="col-12 text-center text-white text-md">
+                            Inicio de sessión
+                        </div>
+                    </div>
                     <div v-show="facial" class="row">
                         <div class="col-6">
                             <span class="text-white"

@@ -1,11 +1,14 @@
 :root {
-    --principal: #149fda;
+    --principal: #2201bd;
     --secundario: #ffc107;
     --correcto: #d2e7c9;
     --secondary: #da1900;
     --transparente: #000000bd;
 }
 
+.bg-principal {
+    background-color: var(--principal);
+}
 .bg-azul {
     background-color: #2198e7;
     color: white !important;

@@ -14,7 +14,9 @@
                     ></a>
                 </li>
                 <li class="nav-item d-none d-sm-inline-block">
-                    <router-link :to="{ name: 'inicio' }" class="nav-link text-white"
+                    <router-link
+                        :to="{ name: 'inicio' }"
+                        class="nav-link text-white"
                         >Inicio</router-link
                     >
                 </li>
