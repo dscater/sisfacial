@@ -16,7 +16,6 @@ class CreateVentasTable extends Migration
         Schema::create('ventas', function (Blueprint $table) {
             $table->id();
             $table->unsignedBigInteger("user_id");
-            $table->unsignedBigInteger("caja_id");
             $table->unsignedBigInteger("cliente_id");
             $table->string("nit", 155);
             $table->decimal("total", 24, 2);
@@ -25,7 +24,7 @@ class CreateVentasTable extends Migration
             $table->date("fecha_registro");
             $table->timestamps();
 
-            $table->foreign("sucursal_id")->on("sucursals")->references("id");
+            $table->foreign("user_id")->on("users")->references("id");
             $table->foreign("cliente_id")->on("clientes")->references("id");
         });
     }

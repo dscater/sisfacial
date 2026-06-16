@@ -15,16 +15,14 @@ class CreateDetalleVentasTable extends Migration
     {
         Schema::create('detalle_ventas', function (Blueprint $table) {
             $table->id();
-            $table->unsignedBigInteger("orden_id");
+            $table->unsignedBigInteger("venta_id");
             $table->unsignedBigInteger("producto_id");
-            $table->unsignedBigInteger("sucursal_stock_id");
             $table->integer("cantidad");
-            $table->enum("venta_mayor", ["NO", "SI"]);
             $table->decimal("precio", 24, 2);
             $table->decimal("subtotal", 24, 2);
             $table->timestamps();
 
-            $table->foreign("orden_id")->on("orden_ventas")->references("id");
+            $table->foreign("venta_id")->on("ventas")->references("id");
             $table->foreign("producto_id")->on("productos")->references("id");
         });
     }

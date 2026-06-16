@@ -3,7 +3,7 @@
 -- https://www.phpmyadmin.net/
 --
 -- Servidor: localhost:3306
--- Tiempo de generación: 09-06-2026 a las 13:13:57
+-- Tiempo de generación: 16-06-2026 a las 13:04:11
 -- Versión del servidor: 8.0.30
 -- Versión de PHP: 8.2.22
 
@@ -99,7 +99,7 @@ CREATE TABLE `configuracions` (
 --
 
 INSERT INTO `configuracions` (`id`, `nombre_sistema`, `alias`, `razon_social`, `nit`, `ciudad`, `dir`, `fono`, `web`, `actividad`, `correo`, `logo`, `created_at`, `updated_at`) VALUES
-(1, 'SISTEMA DE INVENTARIO Y VENTAS', 'SISTEMABI', 'EMPRESA FARMACIA', '10000000000', 'LA PAZ', 'LA PAZ', '222222', '', 'ACTIVIDAD', '', '1682712649_logo.jpg', NULL, '2023-04-28 20:10:49');
+(1, 'SISTEMA DE INVENTARIO Y VENTAS', 'SISFACIAL', 'EMPRESA', '10000000000', 'LA PAZ', 'LA PAZ', '222222', '', 'ACTIVIDAD', '', '1781291728_logo.png', NULL, '2026-06-12 19:15:28');
 
 -- --------------------------------------------------------
 
@@ -268,7 +268,11 @@ INSERT INTO `historial_accions` (`id`, `user_id`, `accion`, `descripcion`, `dato
 (86, 2, 'CREACIÓN', 'EL USUARIO JPERES REGISTRO UN TIPO DE INGRESO', 'created_at: 2023-05-19 19:49:01<br/>id: 3<br/>nombre: CATEGORIA 2<br/>updated_at: 2023-05-19 19:49:01<br/>', NULL, 'TIPO DE INGRESOS', '2023-05-19', '19:49:01', '2023-05-19 23:49:01', '2023-05-19 23:49:01'),
 (87, 2, 'CREACIÓN', 'EL USUARIO JPERES REGISTRO UN PRODUCTO', 'categoria_id: 1<br/>codigo_almacen: A002222<br/>codigo_producto: P0044<br/>created_at: 2023-05-19 19:55:04<br/>descripcion: DESC<br/>fecha_registro: 2023-05-19<br/>id: 10<br/>imagen: <br/>nombre: PRODUCTO NUEVO P0044<br/>precio: 99<br/>stock_actual: 0<br/>stock_min: 10<br/>updated_at: 2023-05-19 19:55:04<br/>', NULL, 'PRODUCTOS', '2023-05-19', '19:55:04', '2023-05-19 23:55:04', '2023-05-19 23:55:04'),
 (88, 2, 'MODIFICACIÓN', 'EL USUARIO JPERES MODIFICÓ UN PRODUCTO', 'categoria_id: 1<br/>codigo_almacen: A002222<br/>codigo_producto: P0044<br/>created_at: 2023-05-19 19:55:04<br/>descripcion: DESC<br/>fecha_registro: 2023-05-19<br/>id: 10<br/>imagen: <br/>nombre: PRODUCTO NUEVO P0044<br/>precio: 99.00<br/>stock_actual: 0<br/>stock_min: 10<br/>updated_at: 2023-05-19 19:55:04<br/>', 'categoria_id: 3<br/>codigo_almacen: A002222<br/>codigo_producto: P0044<br/>created_at: 2023-05-19 19:55:04<br/>descripcion: DESC<br/>fecha_registro: 2023-05-19<br/>id: 10<br/>imagen: <br/>nombre: PRODUCTO NUEVO P0044<br/>precio: 99.00<br/>stock_actual: 0<br/>stock_min: 10<br/>updated_at: 2023-05-19 19:55:13<br/>', 'PRODUCTOS', '2023-05-19', '19:55:13', '2023-05-19 23:55:13', '2023-05-19 23:55:13'),
-(89, 2, 'MODIFICACIÓN', 'EL USUARIO JPERES MODIFICÓ UN PRODUCTO', 'categoria_id: 1<br/>codigo_almacen: A001<br/>codigo_producto: P001<br/>created_at: 2023-04-24 17:36:20<br/>descripcion: <br/>fecha_registro: 2023-04-24<br/>id: 1<br/>imagen: <br/>nombre: PASTILLAS A<br/>precio: 20.00<br/>stock_actual: 93<br/>stock_min: 10<br/>updated_at: 2023-04-27 15:00:50<br/>', 'categoria_id: 3<br/>codigo_almacen: A001<br/>codigo_producto: P001<br/>created_at: 2023-04-24 17:36:20<br/>descripcion: <br/>fecha_registro: 2023-04-24<br/>id: 1<br/>imagen: <br/>nombre: PASTILLAS A<br/>precio: 20.00<br/>stock_actual: 93<br/>stock_min: 10<br/>updated_at: 2023-05-19 19:55:53<br/>', 'PRODUCTOS', '2023-05-19', '19:55:53', '2023-05-19 23:55:53', '2023-05-19 23:55:53');
+(89, 2, 'MODIFICACIÓN', 'EL USUARIO JPERES MODIFICÓ UN PRODUCTO', 'categoria_id: 1<br/>codigo_almacen: A001<br/>codigo_producto: P001<br/>created_at: 2023-04-24 17:36:20<br/>descripcion: <br/>fecha_registro: 2023-04-24<br/>id: 1<br/>imagen: <br/>nombre: PASTILLAS A<br/>precio: 20.00<br/>stock_actual: 93<br/>stock_min: 10<br/>updated_at: 2023-04-27 15:00:50<br/>', 'categoria_id: 3<br/>codigo_almacen: A001<br/>codigo_producto: P001<br/>created_at: 2023-04-24 17:36:20<br/>descripcion: <br/>fecha_registro: 2023-04-24<br/>id: 1<br/>imagen: <br/>nombre: PASTILLAS A<br/>precio: 20.00<br/>stock_actual: 93<br/>stock_min: 10<br/>updated_at: 2023-05-19 19:55:53<br/>', 'PRODUCTOS', '2023-05-19', '19:55:53', '2023-05-19 23:55:53', '2023-05-19 23:55:53'),
+(90, 1, 'MODIFICACIÓN', 'EL USUARIO admin MODIFICÓ LA CONFIGURACIÓN DEL SISTEMA', 'id: 1<br/>nombre_sistema: SISTEMA DE INVENTARIO Y VENTAS<br/>alias: SISTEMABI<br/>razon_social: EMPRESA FARMACIA<br/>nit: 10000000000<br/>ciudad: LA PAZ<br/>dir: LA PAZ<br/>fono: 222222<br/>web: <br/>actividad: ACTIVIDAD<br/>correo: <br/>logo: 1682712649_logo.jpg<br/>created_at: <br/>updated_at: 2023-04-28 16:10:49<br/>', 'id: 1<br/>nombre_sistema: SISTEMA DE INVENTARIO Y VENTAS<br/>alias: SISFACIAL<br/>razon_social: EMPRESA<br/>nit: 10000000000<br/>ciudad: LA PAZ<br/>dir: LA PAZ<br/>fono: 222222<br/>web: <br/>actividad: ACTIVIDAD<br/>correo: <br/>logo: 1682712649_logo.jpg<br/>created_at: <br/>updated_at: 2026-06-12 15:15:17<br/>', 'CONFIGURACIÓN', '2026-06-12', '15:15:17', '2026-06-12 19:15:17', '2026-06-12 19:15:17'),
+(91, 1, 'MODIFICACIÓN', 'EL USUARIO admin MODIFICÓ LA CONFIGURACIÓN DEL SISTEMA', 'id: 1<br/>nombre_sistema: SISTEMA DE INVENTARIO Y VENTAS<br/>alias: SISFACIAL<br/>razon_social: EMPRESA<br/>nit: 10000000000<br/>ciudad: LA PAZ<br/>dir: LA PAZ<br/>fono: 222222<br/>web: <br/>actividad: ACTIVIDAD<br/>correo: <br/>logo: 1682712649_logo.jpg<br/>created_at: <br/>updated_at: 2026-06-12 15:15:17<br/>', 'id: 1<br/>nombre_sistema: SISTEMA DE INVENTARIO Y VENTAS<br/>alias: SISFACIAL<br/>razon_social: EMPRESA<br/>nit: 10000000000<br/>ciudad: LA PAZ<br/>dir: LA PAZ<br/>fono: 222222<br/>web: <br/>actividad: ACTIVIDAD<br/>correo: <br/>logo: 1781291728_logo.png<br/>created_at: <br/>updated_at: 2026-06-12 15:15:28<br/>', 'CONFIGURACIÓN', '2026-06-12', '15:15:28', '2026-06-12 19:15:28', '2026-06-12 19:15:28'),
+(92, 1, 'MODIFICACIÓN', 'EL USUARIO admin MODIFICÓ UN PRODUCTO', 'id: 1<br/>codigo_almacen: A001<br/>codigo_producto: P001<br/>nombre: PASTILLAS A<br/>descripcion: <br/>precio: 20.00<br/>stock_min: 10<br/>stock_actual: 93<br/>imagen: <br/>categoria_id: 3<br/>fecha_registro: 2023-04-24<br/>created_at: 2023-04-24 17:36:20<br/>updated_at: 2023-05-19 19:55:53<br/>', 'id: 1<br/>codigo_almacen: A001<br/>codigo_producto: P001<br/>nombre: TECLADO<br/>descripcion: <br/>precio: 90.00<br/>stock_min: 10<br/>stock_actual: 93<br/>imagen: <br/>categoria_id: 3<br/>fecha_registro: 2023-04-24<br/>created_at: 2023-04-24 17:36:20<br/>updated_at: 2026-06-12 15:19:43<br/>', 'PRODUCTOS', '2026-06-12', '15:19:43', '2026-06-12 19:19:43', '2026-06-12 19:19:43'),
+(93, 1, 'MODIFICACIÓN', 'EL USUARIO admin MODIFICÓ UN PRODUCTO', 'id: 2<br/>codigo_almacen: A001<br/>codigo_producto: P002<br/>nombre: GEL ANTIBACTERIAL<br/>descripcion: <br/>precio: 35.00<br/>stock_min: 5<br/>stock_actual: 99<br/>imagen: <br/>categoria_id: 1<br/>fecha_registro: 2023-04-24<br/>created_at: 2023-04-24 17:44:24<br/>updated_at: 2023-04-28 15:53:34<br/>', 'id: 2<br/>codigo_almacen: A001<br/>codigo_producto: P002<br/>nombre: PARLANTES<br/>descripcion: <br/>precio: 105.00<br/>stock_min: 5<br/>stock_actual: 99<br/>imagen: <br/>categoria_id: 1<br/>fecha_registro: 2023-04-24<br/>created_at: 2023-04-24 17:44:24<br/>updated_at: 2026-06-12 15:19:54<br/>', 'PRODUCTOS', '2026-06-12', '15:19:54', '2026-06-12 19:19:54', '2026-06-12 19:19:54');
 
 -- --------------------------------------------------------
 
@@ -413,8 +417,8 @@ CREATE TABLE `productos` (
 --
 
 INSERT INTO `productos` (`id`, `codigo_almacen`, `codigo_producto`, `nombre`, `descripcion`, `precio`, `stock_min`, `stock_actual`, `imagen`, `categoria_id`, `fecha_registro`, `created_at`, `updated_at`) VALUES
-(1, 'A001', 'P001', 'PASTILLAS A', '', 20.00, 10, 93, '', 3, '2023-04-24', '2023-04-24 21:36:20', '2023-05-19 23:55:53'),
-(2, 'A001', 'P002', 'GEL ANTIBACTERIAL', '', 35.00, 5, 99, NULL, 1, '2023-04-24', '2023-04-24 21:44:24', '2023-04-28 19:53:34'),
+(1, 'A001', 'P001', 'TECLADO', '', 90.00, 10, 93, '', 3, '2023-04-24', '2023-04-24 21:36:20', '2026-06-12 19:19:43'),
+(2, 'A001', 'P002', 'PARLANTES', '', 105.00, 5, 99, '', 1, '2023-04-24', '2023-04-24 21:44:24', '2026-06-12 19:19:54'),
 (3, 'A001', 'P003', 'PRODUCTO 3', '', 100.00, 10, 69, NULL, 1, '2023-04-24', '2023-04-24 21:45:17', '2023-04-28 21:11:48'),
 (7, 'A00111', 'P004', 'PRODUCTO 4', '', 12.00, 12, 86, '1682696496_7.jpg', 1, '2023-04-24', '2023-04-24 21:47:54', '2023-04-28 19:53:34'),
 (10, 'A002222', 'P0044', 'PRODUCTO NUEVO P0044', 'DESC', 99.00, 10, 0, '', 3, '2023-05-19', '2023-05-19 23:55:04', '2023-05-19 23:55:13');
@@ -607,8 +611,8 @@ ALTER TABLE `configuracions`
 --
 ALTER TABLE `detalle_ventas`
   ADD PRIMARY KEY (`id`),
-  ADD KEY `detalle_ordens_orden_id_foreign` (`venta_id`),
-  ADD KEY `detalle_ordens_producto_id_foreign` (`producto_id`);
+  ADD KEY `detalle_ventas_venta_id` (`venta_id`),
+  ADD KEY `detalle_ventas_producto_id` (`producto_id`);
 
 --
 -- Indices de la tabla `fecha_stocks`
@@ -621,23 +625,24 @@ ALTER TABLE `fecha_stocks`
 -- Indices de la tabla `historial_accions`
 --
 ALTER TABLE `historial_accions`
-  ADD PRIMARY KEY (`id`);
+  ADD PRIMARY KEY (`id`),
+  ADD KEY `historial_accions_user_id` (`user_id`);
 
 --
 -- Indices de la tabla `ingreso_productos`
 --
 ALTER TABLE `ingreso_productos`
   ADD PRIMARY KEY (`id`),
-  ADD KEY `ingreso_productos_producto_id_foreign` (`producto_id`),
-  ADD KEY `ingreso_productos_proveedor_id_foreign` (`proveedor_id`),
-  ADD KEY `ingreso_productos_tipo_ingreso_id_foreign` (`tipo_ingreso_id`);
+  ADD KEY `ingreso_productos_producto_id` (`producto_id`),
+  ADD KEY `ingreso_productos_proveedor_id` (`proveedor_id`),
+  ADD KEY `ingreso_productos_tipo_ingreso_id` (`tipo_ingreso_id`);
 
 --
 -- Indices de la tabla `kardex_productos`
 --
 ALTER TABLE `kardex_productos`
   ADD PRIMARY KEY (`id`),
-  ADD KEY `kardex_productos_producto_id_foreign` (`producto_id`);
+  ADD KEY `kardex_productos_producto_id` (`producto_id`);
 
 --
 -- Indices de la tabla `migrations`
@@ -657,7 +662,8 @@ ALTER TABLE `personal_access_tokens`
 -- Indices de la tabla `productos`
 --
 ALTER TABLE `productos`
-  ADD PRIMARY KEY (`id`);
+  ADD PRIMARY KEY (`id`),
+  ADD KEY `productos_categoria_id` (`categoria_id`);
 
 --
 -- Indices de la tabla `proveedors`
@@ -670,8 +676,8 @@ ALTER TABLE `proveedors`
 --
 ALTER TABLE `salida_productos`
   ADD PRIMARY KEY (`id`),
-  ADD KEY `salida_productos_producto_id_foreign` (`producto_id`),
-  ADD KEY `salida_productos_tipo_salida_id_foreign` (`tipo_salida_id`);
+  ADD KEY `salida_productos_producto_id` (`producto_id`),
+  ADD KEY `salida_productos_tipo_salida_id` (`tipo_salida_id`);
 
 --
 -- Indices de la tabla `tipo_ingresos`
@@ -697,7 +703,8 @@ ALTER TABLE `users`
 --
 ALTER TABLE `ventas`
   ADD PRIMARY KEY (`id`),
-  ADD KEY `orden_ventas_cliente_id_foreign` (`cliente_id`);
+  ADD KEY `ventas_user_id` (`user_id`),
+  ADD KEY `ventas_cliente_id` (`cliente_id`);
 
 --
 -- AUTO_INCREMENT de las tablas volcadas
@@ -737,7 +744,7 @@ ALTER TABLE `fecha_stocks`
 -- AUTO_INCREMENT de la tabla `historial_accions`
 --
 ALTER TABLE `historial_accions`
-  MODIFY `id` bigint UNSIGNED NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=90;
+  MODIFY `id` bigint UNSIGNED NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=94;
 
 --
 -- AUTO_INCREMENT de la tabla `ingreso_productos`
@@ -810,10 +817,58 @@ ALTER TABLE `ventas`
 --
 
 --
+-- Filtros para la tabla `detalle_ventas`
+--
+ALTER TABLE `detalle_ventas`
+  ADD CONSTRAINT `detalle_ventas_producto_id` FOREIGN KEY (`producto_id`) REFERENCES `productos` (`id`),
+  ADD CONSTRAINT `detalle_ventas_venta_id` FOREIGN KEY (`venta_id`) REFERENCES `ventas` (`id`);
+
+--
 -- Filtros para la tabla `fecha_stocks`
 --
 ALTER TABLE `fecha_stocks`
+  ADD CONSTRAINT `fecha_stocks_producto_id` FOREIGN KEY (`producto_id`) REFERENCES `productos` (`id`),
   ADD CONSTRAINT `fecha_stocks_producto_id_foreign` FOREIGN KEY (`producto_id`) REFERENCES `productos` (`id`) ON DELETE CASCADE;
+
+--
+-- Filtros para la tabla `historial_accions`
+--
+ALTER TABLE `historial_accions`
+  ADD CONSTRAINT `historial_accions_user_id` FOREIGN KEY (`user_id`) REFERENCES `users` (`id`);
+
+--
+-- Filtros para la tabla `ingreso_productos`
+--
+ALTER TABLE `ingreso_productos`
+  ADD CONSTRAINT `ingreso_productos_producto_id` FOREIGN KEY (`producto_id`) REFERENCES `productos` (`id`),
+  ADD CONSTRAINT `ingreso_productos_proveedor_id` FOREIGN KEY (`proveedor_id`) REFERENCES `proveedors` (`id`),
+  ADD CONSTRAINT `ingreso_productos_tipo_ingreso_id` FOREIGN KEY (`tipo_ingreso_id`) REFERENCES `tipo_ingresos` (`id`);
+
+--
+-- Filtros para la tabla `kardex_productos`
+--
+ALTER TABLE `kardex_productos`
+  ADD CONSTRAINT `kardex_productos_producto_id` FOREIGN KEY (`producto_id`) REFERENCES `productos` (`id`);
+
+--
+-- Filtros para la tabla `productos`
+--
+ALTER TABLE `productos`
+  ADD CONSTRAINT `productos_categoria_id` FOREIGN KEY (`categoria_id`) REFERENCES `categorias` (`id`);
+
+--
+-- Filtros para la tabla `salida_productos`
+--
+ALTER TABLE `salida_productos`
+  ADD CONSTRAINT `salida_productos_producto_id` FOREIGN KEY (`producto_id`) REFERENCES `productos` (`id`),
+  ADD CONSTRAINT `salida_productos_tipo_salida_id` FOREIGN KEY (`tipo_salida_id`) REFERENCES `tipo_salidas` (`id`);
+
+--
+-- Filtros para la tabla `ventas`
+--
+ALTER TABLE `ventas`
+  ADD CONSTRAINT `ventas_cliente_id` FOREIGN KEY (`cliente_id`) REFERENCES `clientes` (`id`),
+  ADD CONSTRAINT `ventas_user_id` FOREIGN KEY (`user_id`) REFERENCES `users` (`id`);
 COMMIT;
 
 /*!40101 SET CHARACTER_SET_CLIENT=@OLD_CHARACTER_SET_CLIENT */;

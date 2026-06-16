@@ -24,6 +24,8 @@ class CreateHistorialAccionsTable extends Migration
             $table->date("fecha");
             $table->time("hora");
             $table->timestamps();
+
+            $table->foreign("user_id")->on("users")->references("id");
         });
     }
 

@@ -15,19 +15,19 @@ class CreateProductosTable extends Migration
     {
         Schema::create('productos', function (Blueprint $table) {
             $table->id();
-            $table->string("codigo", 255);
+            $table->string("codigo_almacen", 255);
+            $table->string("codigo_producto", 255);
             $table->string("nombre", 255);
-            $table->string("medida", 255);
+            $table->text("descripcion")->nullable();
             $table->unsignedBigInteger("categoria_id");
-            $table->unsignedBigInteger("grupo_id");
             $table->decimal("precio", 24, 2);
-            $table->decimal("precio_mayor", 24, 2);
-            $table->integer("stock_min");
-            $table->enum("descontar_stock", ["SI", "NO"]);
+            $table->double("stock_min");
+            $table->double("stock_actual");
+            $table->string("imagen", 255)->nullable();
             $table->date("fecha_registro");
             $table->timestamps();
 
-            $table->foreign("grupo_id")->on("grupos")->references("id");
+            $table->foreign("categoria_id")->on("categorias")->references("id");
         });
     }
 

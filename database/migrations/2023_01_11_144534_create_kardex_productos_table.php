@@ -16,7 +16,6 @@ class CreateKardexProductosTable extends Migration
         Schema::create('kardex_productos', function (Blueprint $table) {
             $table->id();
             $table->string("lugar", 255)->nullable();
-            $table->unsignedBigInteger("lugar_id")->nullable();
             $table->string("tipo_registro", 255)->nullable();
             $table->unsignedBigInteger("registro_id")->nullable();
             $table->unsignedBigInteger("producto_id");
