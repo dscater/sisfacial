@@ -564,7 +564,6 @@ class AnalisisBiController extends Controller
         ]);
     }
 
-
     /**
      * Entrenar el modelo de filtrado colaborativo Item-Based basado en las ventas de productos.
      */
